@@ -1,0 +1,16 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "description": "Buy groceries and milk",
+      "completed": true,
+      "created": "2026-01-09T03:46:30.948815"
+    },
+    {
+      "id": 2,
+      "description": "Verify Phase I Baseline",
+      "completed": false,
+      "created": "2026-01-09T03:55:04.607683"
+    }
+  ]
+}
